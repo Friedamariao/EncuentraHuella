@@ -40,10 +40,10 @@ function createSeedReports() {
       animalType: "Perro",
       size: "Mediano",
       description:
-        "Perro café con manchas blancas en el pecho, collar rojo sin placa. Se ve cansado y se acerca a la gente. Estaba cerca de la Plaza de Armas.",
+        "Perro café con manchas blancas y orejas caídas, sin collar visible. Se ve cansado pero se acerca a la gente. Estaba cerca de la Plaza de Armas.",
       found: false,
       createdAt: hoursAgo(3),
-      images: ["assets/images/sightings/sample-dog.svg"],
+      images: ["assets/images/sightings/sample-dog-hound.jpg"],
     },
     {
       id: 2,
@@ -52,10 +52,10 @@ function createSeedReports() {
       animalType: "Gato",
       size: "Pequeño",
       description:
-        "Gato gris de ojos verdes, muy asustado. Estaba escondido debajo de un carro en una calle cerca del Parque de Morales.",
+        "Gatito gris atigrado de ojos verdes, muy asustado. Caminaba entre las hojas secas en una calle cerca del Parque de Morales.",
       found: false,
       createdAt: hoursAgo(9),
-      images: ["assets/images/sightings/sample-cat.svg"],
+      images: ["assets/images/sightings/sample-cat-gray.jpg"],
     },
     {
       id: 3,
@@ -64,10 +64,10 @@ function createSeedReports() {
       animalType: "Perro",
       size: "Grande",
       description:
-        "Perro grande de pelo negro, parece de raza labrador. Traía una correa rota. Lo vi corriendo cerca de la entrada del Parque Tangamanga I.",
+        "Perro grande tipo pastor alemán, pelo café y negro, ojos color ámbar. Se echó a descansar en el pasto y no se aleja. Lo vi cerca de la entrada del Parque Tangamanga I.",
       found: false,
       createdAt: hoursAgo(26),
-      images: ["assets/images/sightings/sample-dog.svg"],
+      images: ["assets/images/sightings/sample-dog-shepherd.jpg"],
     },
     {
       id: 4,
@@ -100,10 +100,34 @@ function createSeedReports() {
       animalType: "Gato",
       size: "Mediano",
       description:
-        "Gato naranja atigrado, muy tranquilo y bien alimentado. Lleva un collar azul con un cascabel. Duerme en la entrada de una tienda.",
+        "Gato color crema con una tira de tela café amarrada al cuello, ojos ámbar. Muy tranquilo, estaba en la entrada de una bodega.",
       found: true,
       createdAt: hoursAgo(75),
-      images: ["assets/images/sightings/sample-cat.svg"],
+      images: ["assets/images/sightings/sample-cat-cream.jpg"],
+    },
+    {
+      id: 7,
+      latitude: 22.133,
+      longitude: -101.02,
+      animalType: "Perro",
+      size: "Grande",
+      description:
+        "Golden retriever de pelo dorado, muy dócil y bien cuidado. Estaba parado en un pasto cerca de una zona de Lomas, con la lengua de fuera por el calor.",
+      found: false,
+      createdAt: hoursAgo(12),
+      images: ["assets/images/sightings/sample-dog-golden.jpg"],
+    },
+    {
+      id: 8,
+      latitude: 22.1745,
+      longitude: -101.003,
+      animalType: "Gato",
+      size: "Mediano",
+      description:
+        "Gato blanco con la cola café y ojos ámbar. Camina por un terreno con pasto recién cortado; se deja ver pero no deja que lo toquen.",
+      found: false,
+      createdAt: hoursAgo(40),
+      images: ["assets/images/sightings/sample-cat-white.jpg"],
     },
   ];
 }

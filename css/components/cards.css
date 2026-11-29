@@ -169,15 +169,11 @@
 }
 
 @media (min-width: 64rem) {
-    .sighting-card {
-        grid-template-columns: 8rem minmax(0, 1fr);
-    }
-
+    /* Foto arriba y a lo ancho para que el animal se vea completo. */
     .sighting-card__image {
-        width: 8rem;
-        height: 100%;
-        min-height: 12rem;
-        aspect-ratio: auto;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
     }
 }
 
