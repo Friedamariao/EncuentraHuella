@@ -11,7 +11,7 @@
 
 // Si cambian los reportes de ejemplo, sube el número de versión: así los
 // navegadores que ya tenían datos guardados cargan los nuevos.
-const STORAGE_KEY = "encuentrahuella:reports:v2";
+const STORAGE_KEY = "encuentrahuella:reports:v3";
 
 // Se dispara cuando la lista de reportes cambia (nuevo reporte, marcado, reinicio).
 export const REPORTS_CHANGED_EVENT = "reports:changed";
@@ -78,10 +78,10 @@ function createSeedReports() {
       animalType: "Ave",
       size: "Pequeño",
       description:
-        "Periquito azul con pecho blanco posado en un árbol de la Alameda. Se deja ver de cerca, probablemente es de alguien.",
+        "Periquito australiano azul con la cabeza blanca y rayas grises en las alas. Llegó a una banca de la Alameda y se dejó agarrar; probablemente es de alguien. Lo tengo en una jaula mientras aparece su dueño.",
       found: false,
       createdAt: hoursAgo(31),
-      images: ["assets/images/sightings/sample-bird.svg"],
+      images: ["assets/images/sightings/sample-bird-budgie.jpg"],
     },
     {
       id: 5,
@@ -90,10 +90,10 @@ function createSeedReports() {
       animalType: "Conejo",
       size: "Pequeño",
       description:
-        "Conejo blanco con orejas caídas en un jardín de la colonia. No se mueve mucho y parece acostumbrado a las personas.",
+        "Conejo café claro con la cola blanca, comiendo pasto en un jardín de la colonia. Parece acostumbrado a las personas y no huyó cuando me acerqué.",
       found: false,
       createdAt: hoursAgo(50),
-      images: ["assets/images/sightings/sample-rabbit.svg"],
+      images: ["assets/images/sightings/sample-rabbit-brown.jpg"],
     },
     {
       id: 6,
