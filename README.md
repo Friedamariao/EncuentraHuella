@@ -8,7 +8,7 @@ Its purpose is to help people search for a lost pet by reviewing sighting report
 
 The current version is a semi-functional demo that runs entirely in the browser and can be hosted as a static site (GitHub Pages).
 
-There is no backend or database. The sample reports live in `js/data/reports-store.js`, and the reports added from the form are kept in the browser's `localStorage`, so each visitor only sees their own data. The "Restablecer demo" button on the sightings page restores the sample reports.
+There is no backend or database. The sample reports live in `js/data/reports-store.js`, and the reports added from the form are kept in the browser's `localStorage`, so each visitor only sees their own data.
 
 The map uses Leaflet with OpenStreetMap tiles (no API key required). Leaflet is included in `js/lib/leaflet/`.
 

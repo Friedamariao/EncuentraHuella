@@ -2,7 +2,6 @@ import { popUpReportes } from "./popUpReportes.js";
 import {
     getReports,
     markReportAsFound,
-    resetDemoData,
     resolveImageUrl,
     REPORTS_CHANGED_EVENT,
     REPORT_SELECTED_EVENT,
@@ -10,7 +9,6 @@ import {
 
 const contenedorTarjetas = document.querySelector(".sightings-list");
 const contadorReportes = document.getElementById("results-header__count");
-const botonReiniciar = document.getElementById("reset-demo");
 
 function crearTarjeta(report) {
     const tarjeta = document.createElement("article");
@@ -147,18 +145,6 @@ function mostrarReportes() {
 
     contadorReportes.textContent =
         reportes.length === 1 ? "1 reporte" : reportes.length + " reportes";
-}
-
-if (botonReiniciar) {
-    botonReiniciar.addEventListener("click", () => {
-        const confirmado = window.confirm(
-            "Se borrarán los reportes que agregaste y volverán los de ejemplo. ¿Continuar?"
-        );
-
-        if (confirmado) {
-            resetDemoData();
-        }
-    });
 }
 
 window.addEventListener(REPORTS_CHANGED_EVENT, mostrarReportes);
