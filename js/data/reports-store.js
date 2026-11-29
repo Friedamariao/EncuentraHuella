@@ -9,7 +9,9 @@
    - No hay servidor ni base de datos. Cada visitante ve sus propios datos.
    ========================================================================== */
 
-const STORAGE_KEY = "encuentrahuella:reports:v1";
+// Si cambian los reportes de ejemplo, sube el número de versión: así los
+// navegadores que ya tenían datos guardados cargan los nuevos.
+const STORAGE_KEY = "encuentrahuella:reports:v2";
 
 // Se dispara cuando la lista de reportes cambia (nuevo reporte, marcado, reinicio).
 export const REPORTS_CHANGED_EVENT = "reports:changed";
