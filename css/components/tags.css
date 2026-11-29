@@ -1,0 +1,32 @@
+/* ==========================================================================
+   Tags
+   ========================================================================== */
+
+.tag {
+    display: inline-flex;
+    width: fit-content;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--border-radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.tag--cat {
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+}
+
+.tag--dog {
+    background-color: var(--color-secondary-light);
+    color: var(--color-secondary-dark);
+}
+
+.tag--bird {
+    background-color: var(--color-accent-light);
+    color: #633f00;
+}

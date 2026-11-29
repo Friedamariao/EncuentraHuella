@@ -1,0 +1,174 @@
+/* ==========================================================================
+   Sighting report page
+   ========================================================================== */
+
+.report-page {
+    padding-block: var(--space-7);
+}
+
+.report-page__header {
+    display: grid;
+    max-width: 48rem;
+    gap: var(--space-3);
+    margin-bottom: var(--space-7);
+}
+
+.report-page__eyebrow {
+    color: var(--color-secondary-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.report-page__description {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-lg);
+}
+
+.report-form {
+    display: grid;
+    max-width: 56rem;
+    margin-inline: auto;
+    overflow: hidden;
+    border: var(--border-width) solid var(--color-border-light);
+    border-radius: var(--border-radius-xl);
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.report-form__section {
+    display: grid;
+    gap: var(--space-5);
+    padding: var(--space-5);
+}
+
+.report-form__section + .report-form__section {
+    border-top: var(--border-width) solid var(--color-border-light);
+}
+
+.report-form__section-heading {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.report-form__section-heading h2 {
+    font-size: var(--font-size-xl);
+}
+
+.report-form__section-description {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+.report-map {
+    position: relative;
+    display: grid;
+    min-height: 15rem;
+    place-items: center;
+    overflow: hidden;
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    background:
+        linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)),
+        repeating-linear-gradient(
+            28deg,
+            transparent 0,
+            transparent 55px,
+            rgb(195 198 206 / 50%) 56px,
+            rgb(195 198 206 / 50%) 61px
+        ),
+        repeating-linear-gradient(
+            118deg,
+            transparent 0,
+            transparent 80px,
+            rgb(195 198 206 / 40%) 81px,
+            rgb(195 198 206 / 40%) 87px
+        ),
+        var(--color-surface-muted);
+}
+
+.report-map::before,
+.report-map::after {
+    position: absolute;
+    border-radius: 40%;
+    background-color: rgb(162 238 224 / 45%);
+    content: "";
+}
+
+.report-map::before {
+    top: 12%;
+    left: 8%;
+    width: 7rem;
+    height: 5rem;
+}
+
+.report-map::after {
+    right: 7%;
+    bottom: 8%;
+    width: 9rem;
+    height: 6rem;
+}
+
+.report-map__marker {
+    position: relative;
+    z-index: var(--z-index-base);
+    display: grid;
+    gap: var(--space-2);
+    justify-items: center;
+}
+
+.report-map__marker img {
+    display: block;
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+}
+
+.report-map__label {
+    padding: var(--space-2) var(--space-3);
+    border: var(--border-width) solid var(--color-border-light);
+    border-radius: var(--border-radius);
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-sm);
+    color: var(--color-primary);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+}
+
+.report-form__actions {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    border-top: var(--border-width) solid var(--color-border-light);
+    background-color: var(--color-surface-muted);
+}
+
+.report-form__prototype-notice {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+    text-align: center;
+}
+
+@media (min-width: 48rem) {
+    .report-page {
+        padding-block: var(--space-8);
+    }
+
+    .report-form__section {
+        padding: var(--space-6);
+    }
+
+    .report-form__actions {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+        padding: var(--space-5) var(--space-6);
+    }
+
+    .report-form__prototype-notice {
+        margin-right: auto;
+        text-align: left;
+    }
+}

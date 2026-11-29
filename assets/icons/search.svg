@@ -1,0 +1,18 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  role="img"
+>
+  <title>Buscar</title>
+
+  <g
+    fill="none"
+    stroke="#17324d"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="2"
+  >
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m16 16 4 4"/>
+  </g>
+</svg>

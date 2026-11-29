@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Containers and general page layout
+   ========================================================================== */
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.container {
+    width: min(
+        100% - (var(--page-padding-mobile) * 2),
+        var(--container-width)
+    );
+    margin-inline: auto;
+}
+
+.content-container {
+    width: min(
+        100% - (var(--page-padding-mobile) * 2),
+        var(--content-width)
+    );
+    margin-inline: auto;
+}
+
+.page-section {
+    padding-block: var(--space-7);
+}
+
+.page-placeholder {
+    display: grid;
+    min-height: 60vh;
+    place-items: center;
+    padding-block: var(--space-7);
+    text-align: center;
+}
+
+.page-placeholder__content {
+    display: grid;
+    max-width: 42rem;
+    gap: var(--space-4);
+    justify-items: center;
+}
+
+@media (min-width: 48rem) {
+    .container,
+    .content-container {
+        width: calc(100% - (var(--page-padding-tablet) * 2));
+    }
+
+    .page-section {
+        padding-block: var(--space-8);
+    }
+}
+
+@media (min-width: 64rem) {
+    .container,
+    .content-container {
+        width: calc(100% - (var(--page-padding-desktop) * 2));
+    }
+
+    .page-section {
+        padding-block: var(--space-9);
+    }
+}

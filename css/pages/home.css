@@ -1,0 +1,209 @@
+/* ==========================================================================
+   Homepage
+   ========================================================================== */
+
+.home-hero {
+    overflow: hidden;
+    padding-block: var(--space-7);
+}
+
+.home-hero__grid {
+    display: grid;
+    gap: var(--space-7);
+    align-items: center;
+}
+
+.home-hero__content {
+    display: grid;
+    gap: var(--space-5);
+}
+
+.home-hero__eyebrow {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--border-radius-full);
+    background-color: var(--color-secondary-light);
+    color: var(--color-secondary-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+}
+
+.home-hero__title {
+    max-width: 13ch;
+}
+
+.home-hero__description {
+    max-width: 38rem;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-lg);
+}
+
+.home-hero__actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.home-hero__note {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+.home-hero__visual {
+    position: relative;
+}
+
+.home-hero__visual::before {
+    position: absolute;
+    inset: var(--space-4) calc(var(--space-4) * -1) calc(var(--space-4) * -1)
+        var(--space-4);
+    z-index: -1;
+    border-radius: var(--border-radius-xl);
+    background-color: var(--color-secondary-light);
+    content: "";
+}
+
+.home-hero__image {
+    width: 100%;
+    border: var(--border-width) solid var(--color-border-light);
+    border-radius: var(--border-radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.home-process {
+    border-block: var(--border-width) solid var(--color-border-light);
+    background-color: var(--color-surface);
+}
+
+.section-heading {
+    display: grid;
+    max-width: 44rem;
+    gap: var(--space-3);
+    margin-bottom: var(--space-7);
+}
+
+.section-heading--center {
+    margin-inline: auto;
+    text-align: center;
+}
+
+.section-heading__eyebrow {
+    color: var(--color-secondary-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.section-heading__description {
+    color: var(--color-text-muted);
+}
+
+.process-grid {
+    display: grid;
+    gap: var(--space-5);
+}
+
+.telegram-section {
+    padding-block: var(--space-8);
+}
+
+.telegram-panel {
+    display: grid;
+    gap: var(--space-6);
+    padding: var(--space-6);
+    overflow: hidden;
+    border-radius: var(--border-radius-xl);
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+}
+
+.telegram-panel__content {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.telegram-panel__icon {
+    display: grid;
+    width: 4rem;
+    height: 4rem;
+    place-items: center;
+    border-radius: var(--border-radius-full);
+    background-color: var(--color-accent-light);
+}
+
+.telegram-panel__icon img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.telegram-panel__title {
+    color: var(--color-text-inverse);
+}
+
+.telegram-panel__description {
+    max-width: 42rem;
+    color: rgb(255 255 255 / 80%);
+}
+
+.telegram-panel__notice {
+    padding: var(--space-4);
+    border: var(--border-width) solid rgb(255 255 255 / 18%);
+    border-radius: var(--border-radius);
+    background-color: rgb(255 255 255 / 7%);
+    color: rgb(255 255 255 / 75%);
+    font-size: var(--font-size-sm);
+}
+
+.telegram-panel__action {
+    align-self: center;
+}
+
+.telegram-panel .button--primary {
+    background-color: var(--color-accent);
+    color: var(--color-primary-dark);
+}
+
+.telegram-panel .button--primary:hover {
+    background-color: var(--color-accent-light);
+}
+
+@media (min-width: 36rem) {
+    .home-hero__actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+@media (min-width: 48rem) {
+    .home-hero {
+        padding-block: var(--space-8);
+    }
+
+    .home-hero__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .telegram-panel {
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        padding: var(--space-7);
+    }
+}
+
+@media (min-width: 64rem) {
+    .home-hero {
+        padding-block: var(--space-9);
+    }
+
+    .home-hero__grid {
+        gap: var(--space-9);
+    }
+}

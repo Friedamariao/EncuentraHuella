@@ -1,0 +1,197 @@
+/* ==========================================================================
+   Cards
+   ========================================================================== */
+
+.card {
+    overflow: hidden;
+    border: var(--border-width) solid var(--color-border-light);
+    border-radius: var(--border-radius-lg);
+    background-color: var(--color-surface);
+}
+
+/* Homepage process cards */
+
+.process-card {
+    display: grid;
+    height: 100%;
+    align-content: start;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    transition:
+        border-color var(--transition-base),
+        box-shadow var(--transition-base),
+        transform var(--transition-base);
+}
+
+.process-card:hover {
+    border-color: var(--color-secondary);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.process-card__number {
+    color: var(--color-text-muted);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.process-card__icon {
+    display: grid;
+    width: 3.5rem;
+    height: 3.5rem;
+    flex: 0 0 3.5rem;
+    place-items: center;
+    border-radius: var(--border-radius-full);
+    background-color: var(--color-primary-light);
+}
+
+.process-card:nth-child(2) .process-card__icon {
+    background-color: var(--color-secondary-light);
+}
+
+.process-card:nth-child(3) .process-card__icon {
+    background-color: var(--color-accent-light);
+}
+
+.process-card__icon img {
+    display: block;
+    width: 1.75rem;
+    height: 1.75rem;
+    object-fit: contain;
+}
+
+.process-card__content {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.process-card__description {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+/* Sighting result cards */
+
+.sighting-card {
+    display: grid;
+    min-width: 0;
+    overflow: hidden;
+    transition:
+        border-color var(--transition-base),
+        box-shadow var(--transition-base),
+        transform var(--transition-base);
+}
+
+.sighting-card:hover {
+    border-color: var(--color-secondary);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.sighting-card--selected {
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 2px rgb(47 125 114 / 15%);
+}
+
+.sighting-card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: var(--color-surface-muted);
+}
+
+.sighting-card__body {
+    display: grid;
+    min-width: 0;
+    align-content: start;
+    gap: var(--space-3);
+    padding: var(--space-4);
+}
+
+.sighting-card__heading {
+    display: flex;
+    min-width: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-3);
+}
+
+.sighting-card__title {
+    min-width: 0;
+    font-size: var(--font-size-lg);
+}
+
+.sighting-card__description {
+    overflow: hidden;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+    overflow-wrap: anywhere;
+}
+
+.sighting-card__metadata {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.sighting-card__meta {
+    display: flex;
+    min-width: 0;
+    align-items: flex-start;
+    gap: var(--space-2);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+    overflow-wrap: anywhere;
+}
+
+.sighting-card__meta img {
+    display: block;
+    width: 1rem;
+    height: 1rem;
+    flex: 0 0 1rem;
+    margin-top: 0.1rem;
+    object-fit: contain;
+}
+
+.sighting-card__footer {
+    padding-top: var(--space-3);
+    border-top: var(--border-width) solid var(--color-border-light);
+}
+
+.sighting-card__distance {
+    color: var(--color-secondary-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+}
+
+@media (min-width: 64rem) {
+    .sighting-card {
+        grid-template-columns: 8rem minmax(0, 1fr);
+    }
+
+    .sighting-card__image {
+        width: 8rem;
+        height: 100%;
+        min-height: 12rem;
+        aspect-ratio: auto;
+    }
+}
+
+.sighting-card__button {
+    padding: var(--space-2) var(--space-4);
+    border: var(--border-width) solid var(--color-secondary);
+    border-radius: 999px;
+    background-color: transparent;
+    color: var(--color-secondary-dark);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+}
+
+.sighting-card__button:hover {
+    background-color: var(--color-secondary);
+    color: #fff;
+}

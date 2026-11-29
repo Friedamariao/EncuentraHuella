@@ -1,0 +1,30 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 300"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">Ave doméstica amarilla</title>
+  <desc id="description">Ilustración de un ave doméstica amarilla.</desc>
+
+  <rect width="400" height="300" fill="#a2eee0"/>
+  <circle cx="320" cy="65" r="55" fill="#d1e4ff"/>
+  <ellipse cx="205" cy="268" rx="105" ry="14" fill="#17324d" opacity=".12"/>
+
+  <g transform="translate(110 32)">
+    <ellipse cx="90" cy="125" rx="68" ry="98" fill="#e7b84d"/>
+    <circle cx="90" cy="68" r="61" fill="#f2cc5d"/>
+    <circle cx="68" cy="60" r="7" fill="#17324d"/>
+    <circle cx="112" cy="60" r="7" fill="#17324d"/>
+    <path d="m90 75-21 13 21 13 21-13Z" fill="#d99a3d"/>
+    <path
+      d="M45 125c-36 30-38 83-11 106 33-11 54-38 53-78Z"
+      fill="#d99a3d"
+    />
+    <path
+      d="M135 125c36 30 38 83 11 106-33-11-54-38-53-78Z"
+      fill="#d99a3d"
+    />
+    <path d="m76 214-11 36m39-36 11 36" stroke="#b97826" stroke-width="6"/>
+  </g>
+</svg>

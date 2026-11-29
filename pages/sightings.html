@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Busca avistamientos de animales dentro de una ubicación y radio determinados."
+    />
+
+    <title>Buscar avistamientos | EncuentraHuella</title>
+
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/pages/sightings.css" />
+    <link rel="stylesheet" href="../css/components/popup.css" />
+    <link rel="stylesheet" href="../js/lib/leaflet/leaflet.css" />
+
+    <script src="../js/lib/leaflet/leaflet.js"></script>
+    <script src="../js/main.js" type="module"></script>
+    <script src="../js/map.js" type="module"></script>
+    <script src="../js/sighting_cards.js" type="module"></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-logo"
+          href="../index.html"
+          aria-label="EncuentraHuella, inicio"
+        >
+          <span class="site-logo__mark" aria-hidden="true">
+            <img src="../assets/icons/paw.svg" alt="" />
+          </span>
+
+          <span>EncuentraHuella</span>
+        </a>
+
+        <nav class="site-navigation" aria-label="Navegación principal">
+          <ul class="site-navigation__menu">
+            <li>
+              <a class="site-navigation__link" href="../index.html"> Inicio </a>
+            </li>
+
+            <li>
+              <a
+                class="site-navigation__link"
+                href="./sightings.html"
+                aria-current="page"
+              >
+                Buscar avistamientos
+              </a>
+            </li>
+
+            <li>
+              <a class="button button--primary" href="./report.html">
+                Reportar avistamiento
+              </a>
+            </li>
+          </ul>
+
+          <button
+            class="mobile-menu-button"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            data-mobile-menu-button
+          >
+            <img src="../assets/icons/menu.svg" alt="" />
+          </button>
+        </nav>
+      </div>
+
+      <nav
+        class="mobile-navigation"
+        id="mobile-navigation"
+        aria-label="Navegación móvil"
+        data-mobile-navigation
+      >
+        <ul class="container mobile-navigation__menu">
+          <li>
+            <a class="mobile-navigation__link" href="../index.html"> Inicio </a>
+          </li>
+
+          <li>
+            <a
+              class="mobile-navigation__link"
+              href="./sightings.html"
+              aria-current="page"
+            >
+              Buscar avistamientos
+            </a>
+          </li>
+
+          <li class="mobile-navigation__action">
+            <a class="button button--primary button--full" href="./report.html">
+              Reportar avistamiento
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="sightings-page">
+
+      <div class="sightings-layout">
+        <aside class="sightings-sidebar" aria-label="Búsqueda y resultados">
+          <div class="results-header">
+            <div>
+              <h2>Reportes</h2>
+
+              <p class="results-header__count" id="results-header__count"></p>
+            </div>
+
+            <button
+              class="button button--ghost"
+              type="button"
+              id="reset-demo"
+            >
+              Restablecer demo
+            </button>
+          </div>
+
+          <div class="sightings-list" id="sightings-list"></div>
+        </aside>
+
+        <section
+          class="sightings-map"
+          aria-label="Mapa de avistamientos"
+        >
+          <div id="map" style="width: 100%; height: 100%;"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

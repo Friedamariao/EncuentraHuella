@@ -1,0 +1,36 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 300"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">Gato gris</title>
+  <desc id="description">Ilustración de un gato gris visto en una zona residencial.</desc>
+
+  <rect width="400" height="300" fill="#d1e4ff"/>
+  <circle cx="330" cy="55" r="55" fill="#a2eee0"/>
+  <ellipse cx="200" cy="270" rx="120" ry="16" fill="#17324d" opacity=".12"/>
+
+  <g transform="translate(95 28)">
+    <path d="m58 72-22-64 59 40Zm96 0 22-64-59 40Z" fill="#64748b"/>
+    <ellipse cx="106" cy="106" rx="82" ry="72" fill="#8291a5"/>
+    <ellipse cx="78" cy="101" rx="8" ry="11" fill="#17324d"/>
+    <ellipse cx="134" cy="101" rx="8" ry="11" fill="#17324d"/>
+    <path d="m106 119-12 9 12 8 12-8Z" fill="#17324d"/>
+    <path
+      d="M106 136c-7 9-15 12-25 12m25-12c7 9 15 12 25 12"
+      fill="none"
+      stroke="#17324d"
+      stroke-linecap="round"
+      stroke-width="4"
+    />
+    <path d="M45 165c-19 34-21 75-7 107h136c14-32 12-73-7-107Z" fill="#8291a5"/>
+    <path
+      d="M169 211c48 2 61-56 26-73"
+      fill="none"
+      stroke="#8291a5"
+      stroke-linecap="round"
+      stroke-width="18"
+    />
+  </g>
+</svg>

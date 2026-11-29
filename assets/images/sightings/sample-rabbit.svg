@@ -1,0 +1,31 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 300"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">Conejo blanco</title>
+  <desc id="description">Ilustración de un conejo blanco con orejas caídas visto en un jardín.</desc>
+
+  <rect width="400" height="300" fill="#d1e4ff"/>
+  <circle cx="330" cy="55" r="55" fill="#a2eee0"/>
+  <ellipse cx="200" cy="270" rx="110" ry="16" fill="#17324d" opacity=".12"/>
+
+  <g transform="translate(95 28)">
+    <ellipse cx="72" cy="52" rx="20" ry="52" fill="#f1f5f9" transform="rotate(-18 72 52)"/>
+    <ellipse cx="72" cy="56" rx="9" ry="38" fill="#fbcfe8" transform="rotate(-18 72 56)"/>
+    <ellipse cx="140" cy="52" rx="20" ry="52" fill="#f1f5f9" transform="rotate(18 140 52)"/>
+    <ellipse cx="140" cy="56" rx="9" ry="38" fill="#fbcfe8" transform="rotate(18 140 56)"/>
+
+    <ellipse cx="106" cy="170" rx="74" ry="66" fill="#f8fafc"/>
+    <ellipse cx="106" cy="120" rx="58" ry="52" fill="#ffffff"/>
+
+    <circle cx="84" cy="116" r="7" fill="#17324d"/>
+    <circle cx="128" cy="116" r="7" fill="#17324d"/>
+    <circle cx="86" cy="113" r="2" fill="#ffffff"/>
+    <circle cx="130" cy="113" r="2" fill="#ffffff"/>
+
+    <ellipse cx="106" cy="136" rx="8" ry="6" fill="#f9a8d4"/>
+    <path d="M106 142v8m-12 2c4 6 20 6 24 0" fill="none" stroke="#17324d" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

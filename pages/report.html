@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Publica información sobre un animal visto o encontrado."
+    />
+
+    <title>Reportar un avistamiento | EncuentraHuella</title>
+
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/pages/report.css" />
+
+    <script src="../js/main.js" type="module"></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-logo"
+          href="../index.html"
+          aria-label="EncuentraHuella, inicio"
+        >
+          <span class="site-logo__mark" aria-hidden="true">
+            <img src="../assets/icons/paw.svg" alt="" />
+          </span>
+
+          <span>EncuentraHuella</span>
+        </a>
+
+        <nav class="site-navigation" aria-label="Navegación principal">
+          <ul class="site-navigation__menu">
+            <li>
+              <a class="site-navigation__link" href="../index.html"> Inicio </a>
+            </li>
+
+            <li>
+              <a class="site-navigation__link" href="./sightings.html">
+                Buscar avistamientos
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="button button--primary"
+                href="./report.html"
+                aria-current="page"
+              >
+                Reportar avistamiento
+              </a>
+            </li>
+          </ul>
+
+          <button
+            class="mobile-menu-button"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            data-mobile-menu-button
+          >
+            <img src="../assets/icons/menu.svg" alt="" />
+          </button>
+        </nav>
+      </div>
+
+      <nav
+        class="mobile-navigation"
+        id="mobile-navigation"
+        aria-label="Navegación móvil"
+        data-mobile-navigation
+      >
+        <ul class="container mobile-navigation__menu">
+          <li>
+            <a class="mobile-navigation__link" href="../index.html"> Inicio </a>
+          </li>
+
+          <li>
+            <a class="mobile-navigation__link" href="./sightings.html">
+              Buscar avistamientos
+            </a>
+          </li>
+
+          <li class="mobile-navigation__action">
+            <a
+              class="button button--primary button--full"
+              href="./report.html"
+              aria-current="page"
+            >
+              Reportar avistamiento
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="report-page">
+      <div class="container">
+        <header class="report-page__header">
+          <p class="report-page__eyebrow">Nuevo reporte</p>
+
+          <h1>Reportar un avistamiento</h1>
+
+          <p class="report-page__description">
+            Comparte información sobre un animal que viste o encontraste para
+            ayudar a que su familia pueda localizarlo.
+          </p>
+        </header>
+
+        <form class="report-form">
+          <section class="report-form__section">
+            <div class="report-form__section-heading">
+              <h2>Fotografía del animal</h2>
+
+              <p class="report-form__section-description">
+                Incluye una imagen clara donde puedan distinguirse sus
+                características físicas.
+              </p>
+            </div>
+
+            <label class="upload-field" for="animal-photo">
+              <input
+                class="upload-field__input"
+                id="animal-photo"
+                name="imagen[]"
+                type="file" 
+                multiple
+                required
+              />
+
+              <span class="upload-field__content">
+                <span class="upload-field__icon" aria-hidden="true">
+                  <img src="../assets/icons/upload.svg" alt="" />
+                </span>
+
+                <span class="upload-field__title" id="upload-field-title">
+                  Selecciona una fotografía
+                </span>
+
+                <span class="upload-field__description" id="upload-field__description">
+                  Haz clic para elegir una imagen desde tu dispositivo.
+                </span>
+
+                <span class="upload-field__formats">
+                  Formatos sugeridos: JPG, PNG o WebP
+                </span>
+              </span>
+            </label>
+          </section>
+
+          <section class="report-form__section">
+            <div class="report-form__section-heading">
+              <h2>Información del animal</h2>
+
+              <p class="report-form__section-description">
+                Describe únicamente la información que pudiste observar.
+              </p>
+            </div>
+
+            <div class="form-grid form-grid--two-columns">
+              <div class="form-group">
+                <label class="form-label" for="animal-type">
+                  Tipo de animal
+                </label>
+
+                <select
+                  class="form-control"
+                  id="animal-type"
+                  name="animal-type"
+                  required
+                >
+                  <option value="" selected disabled>
+                    Selecciona una opción
+                  </option>
+                  <option value="Perro">Perro</option>
+                  <option value="Gato">Gato</option>
+                  <option value="Ave">Ave</option>
+                  <option value="Conejo">Conejo</option>
+                  <option value="Otro">Otro</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="animal-size">
+                  Tamaño aproximado
+                </label>
+
+                <select
+                  class="form-control"
+                  id="animal-size"
+                  name="animal-size"
+                  required
+                >
+                  <option value="" selected disabled>
+                    Selecciona una opción
+                  </option>
+                  <option value="Pequeño">Pequeño</option>
+                  <option value="Mediano">Mediano</option>
+                  <option value="Grande">Grande</option>
+                  <option value="No pude identificarlo">No pude identificarlo</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="animal-description">
+                  Descripción
+                </label>
+
+                <textarea
+                  class="form-control"
+                  id="animal-description"
+                  name="animal-description"
+                  placeholder="Describe el color, pelaje, collar, señas particulares y comportamiento del animal."
+                ></textarea>
+
+                <p class="form-help">
+                  No incluyas información que no hayas podido confirmar.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <input type="hidden" id="latitud" name="latitud">
+          <input type="hidden" id="longitud" name="longitud">
+
+          <div class="report-form__actions">
+            <a class="button button--ghost" href="../index.html"> Cancelar </a>
+
+            <button class="button button--primary" type="submit">
+              Publicar reporte
+            </button>
+          </div>
+        </form>
+
+        <script src="../js/get_location.js" type="text/javascript" defer></script>
+        <script src="../js/count_files.js" type="text/javascript" defer></script>
+        <script src="../js/validate_img_size.js" type="text/javascript" defer></script>
+        <script src="../js/submit_report.js" type="module"></script>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <p class="site-footer__title">EncuentraHuella</p>
+
+          <p class="site-footer__description">
+            Una plataforma comunitaria para centralizar avistamientos de
+            animales.
+          </p>
+        </div>
+
+        <nav aria-label="Navegación secundaria">
+          <ul class="site-footer__navigation">
+            <li>
+              <a class="site-footer__link" href="../index.html"> Inicio </a>
+            </li>
+
+            <li>
+              <a class="site-footer__link" href="./sightings.html">
+                Avistamientos
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="site-footer__link"
+                href="./report.html"
+                aria-current="page"
+              >
+                Reportar
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__legal">
+          &copy; 2026 EncuentraHuella. Prototipo académico.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

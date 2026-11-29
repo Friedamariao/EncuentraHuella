@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Consulta reportes de animales vistos o encontrados en una ubicación y radio determinados."
+    />
+
+    <title>EncuentraHuella</title>
+
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/pages/home.css" />
+
+    <script src="./js/main.js" type="module"></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-logo"
+          href="./index.html"
+          aria-label="EncuentraHuella, inicio"
+        >
+          <span class="site-logo__mark" aria-hidden="true">
+            <img src="./assets/icons/paw.svg" alt="" />
+          </span>
+
+          <span>EncuentraHuella</span>
+        </a>
+
+        <nav class="site-navigation" aria-label="Navegación principal">
+          <ul class="site-navigation__menu">
+            <li>
+              <a
+                class="site-navigation__link"
+                href="./index.html"
+                aria-current="page"
+              >
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a class="site-navigation__link" href="./pages/sightings.html">
+                Buscar avistamientos
+              </a>
+            </li>
+
+            <li>
+              <a class="button button--primary" href="./pages/report.html">
+                Reportar avistamiento
+              </a>
+            </li>
+          </ul>
+
+          <button
+            class="mobile-menu-button"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            data-mobile-menu-button
+          >
+            <img src="./assets/icons/menu.svg" alt="" />
+          </button>
+        </nav>
+      </div>
+
+      <nav
+        class="mobile-navigation"
+        id="mobile-navigation"
+        aria-label="Navegación móvil"
+        data-mobile-navigation
+      >
+        <ul class="container mobile-navigation__menu">
+          <li>
+            <a
+              class="mobile-navigation__link"
+              href="./index.html"
+              aria-current="page"
+            >
+              Inicio
+            </a>
+          </li>
+
+          <li>
+            <a class="mobile-navigation__link" href="./pages/sightings.html">
+              Buscar avistamientos
+            </a>
+          </li>
+
+          <li class="mobile-navigation__action">
+            <a
+              class="button button--primary button--full"
+              href="./pages/report.html"
+            >
+              Reportar avistamiento
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="home-hero">
+        <div class="container home-hero__grid">
+          <div class="home-hero__content">
+            <p class="home-hero__eyebrow">
+              Plataforma comunitaria de avistamientos
+            </p>
+
+            <h1 class="home-hero__title">
+              Busca a tu mascota entre los reportes de tu zona
+            </h1>
+
+            <p class="home-hero__description">
+              EncuentraHuella centraliza reportes de animales vistos o
+              encontrados para que puedas consultar una ubicación y un radio
+              determinados.
+            </p>
+
+            <div class="home-hero__actions">
+              <a class="button button--primary" href="./pages/sightings.html">
+                Buscar avistamientos
+              </a>
+
+              <a class="button button--secondary" href="./pages/report.html">
+                Reportar un avistamiento
+              </a>
+            </div>
+
+            <p class="home-hero__note">
+              Puedes buscar en cualquier ubicación sin crear una cuenta.
+            </p>
+          </div>
+
+          <div class="home-hero__visual">
+            <img
+              class="home-hero__image"
+              src="./assets/images/home/hero-animals.svg"
+              alt="Ilustración de un perro y un gato acompañados por un marcador de ubicación"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="home-process page-section">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <p class="section-heading__eyebrow">Cómo funciona</p>
+
+            <h2>Consulta los reportes en tres pasos</h2>
+
+            <p class="section-heading__description">
+              Define dónde quieres buscar y revisa los avistamientos publicados
+              por otras personas.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <article class="card process-card">
+              <p class="process-card__number">Paso 01</p>
+
+              <div class="process-card__icon" aria-hidden="true">
+                <img src="./assets/icons/map-pin.svg" alt="" />
+              </div>
+
+              <div class="process-card__content">
+                <h3>Elige una ubicación</h3>
+
+                <p class="process-card__description">
+                  Escribe una dirección, colonia o ciudad y selecciona el radio
+                  que deseas consultar.
+                </p>
+              </div>
+            </article>
+
+            <article class="card process-card">
+              <p class="process-card__number">Paso 02</p>
+
+              <div class="process-card__icon" aria-hidden="true">
+                <img src="./assets/icons/search.svg" alt="" />
+              </div>
+
+              <div class="process-card__content">
+                <h3>Explora los reportes</h3>
+
+                <p class="process-card__description">
+                  Revisa las fotografías, descripciones, fechas y ubicaciones de
+                  los avistamientos disponibles.
+                </p>
+              </div>
+            </article>
+
+            <article class="card process-card">
+              <p class="process-card__number">Paso 03</p>
+
+              <div class="process-card__icon" aria-hidden="true">
+                <img src="./assets/icons/paw.svg" alt="" />
+              </div>
+
+              <div class="process-card__content">
+                <h3>Compara la información</h3>
+
+                <p class="process-card__description">
+                  Identifica coincidencias por tipo de animal, rasgos físicos y
+                  zona del avistamiento.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="telegram-section">
+        <div class="container">
+          <div class="telegram-panel">
+            <div class="telegram-panel__content">
+              <div class="telegram-panel__icon" aria-hidden="true">
+                <img src="./assets/icons/telegram.svg" alt="" />
+              </div>
+
+              <h2 class="telegram-panel__title">
+                Recibe nuevos reportes por Telegram
+              </h2>
+
+              <p class="telegram-panel__description">
+                Únete al canal para recibir una notificación cuando se publique
+                un nuevo avistamiento en EncuentraHuella.
+              </p>
+
+              <p class="telegram-panel__notice">
+                En esta primera versión, las notificaciones incluyen reportes de
+                cualquier ubicación y todavía no pueden filtrarse por zona.
+              </p>
+            </div>
+
+            <div class="telegram-panel__action">
+              <a
+                class="button button--primary"
+                href="https://t.me/+yfGb2MlOM1hhNzMx"
+                aria-label="Unirse al canal de Telegram, función aún no disponible"
+              >
+                Unirme al canal
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <p class="site-footer__title">EncuentraHuella</p>
+
+          <p class="site-footer__description">
+            Una plataforma comunitaria para centralizar avistamientos de
+            animales.
+          </p>
+        </div>
+
+        <nav aria-label="Navegación secundaria">
+          <ul class="site-footer__navigation">
+            <li>
+              <a
+                class="site-footer__link"
+                href="./index.html"
+                aria-current="page"
+              >
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a class="site-footer__link" href="./pages/sightings.html">
+                Avistamientos
+              </a>
+            </li>
+
+            <li>
+              <a class="site-footer__link" href="./pages/report.html">
+                Reportar
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__legal">
+          &copy; 2026 EncuentraHuella. Prototipo académico.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

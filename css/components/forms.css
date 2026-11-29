@@ -1,0 +1,149 @@
+/* ==========================================================================
+   Forms
+   ========================================================================== */
+
+.form-group {
+    display: grid;
+    min-width: 0;
+    gap: var(--space-2);
+}
+
+.form-label {
+    color: var(--color-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+}
+
+.form-control {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: var(--space-3) var(--space-4);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--border-radius);
+    outline: none;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast),
+        background-color var(--transition-fast);
+}
+
+.form-control::placeholder {
+    color: var(--color-text-muted);
+    opacity: 0.8;
+}
+
+.form-control:hover {
+    border-color: var(--color-primary);
+}
+
+.form-control:focus {
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 3px rgb(47 125 114 / 15%);
+}
+
+textarea.form-control {
+    min-height: 8rem;
+    line-height: var(--line-height-normal);
+    resize: vertical;
+}
+
+select.form-control {
+    cursor: pointer;
+}
+
+.form-help {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+.form-grid {
+    display: grid;
+    min-width: 0;
+    gap: var(--space-5);
+}
+
+.form-grid--two-columns {
+    grid-template-columns: 1fr;
+}
+
+.form-group--full {
+    grid-column: 1 / -1;
+}
+
+.upload-field {
+    position: relative;
+    display: grid;
+    min-height: 15rem;
+    place-items: center;
+    padding: var(--space-5);
+    overflow: hidden;
+    border: 2px dashed var(--color-border);
+    border-radius: var(--border-radius-lg);
+    background-color: var(--color-surface-muted);
+    text-align: center;
+    transition:
+        border-color var(--transition-fast),
+        background-color var(--transition-fast);
+}
+
+.upload-field:hover,
+.upload-field:focus-within {
+    border-color: var(--color-secondary);
+    background-color: rgb(162 238 224 / 22%);
+}
+
+.upload-field__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.upload-field__content {
+    display: grid;
+    max-width: 24rem;
+    gap: var(--space-3);
+    justify-items: center;
+    pointer-events: none;
+}
+
+.upload-field__icon {
+    display: grid;
+    width: 4rem;
+    height: 4rem;
+    place-items: center;
+    border-radius: var(--border-radius-full);
+    background-color: var(--color-primary-light);
+}
+
+.upload-field__icon img {
+    display: block;
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+}
+
+.upload-field__title {
+    color: var(--color-primary);
+    font-weight: var(--font-weight-semibold);
+}
+
+.upload-field__description {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+.upload-field__formats {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+@media (min-width: 48rem) {
+    .form-grid--two-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
